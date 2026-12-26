@@ -58,13 +58,13 @@ function Navs(): React.JSX.Element {
 
   return (
     <Stack direction="row" spacing={4}>
-      <Link href="https://pymumu.github.io/smartdns" color="inherit">
+      <Link href="https://smartdns.github.io/smartdns" color="inherit">
         {t('Official Site')}
       </Link>
-      <Link href="https://github.com/pymumu/smartdns" color="inherit">
+      <Link href="https://github.com/smartdns/smartdns" color="inherit">
         {t('Source')}
       </Link>
-      <Link href="https://github.com/pymumu/smartdns/issues" color="inherit">
+      <Link href="https://github.com/smartdns/smartdns/issues" color="inherit">
         {t('Issues')}
       </Link>
     </Stack>

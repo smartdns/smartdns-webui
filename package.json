@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "author": "Ruilin Peng",
   "licence": "MIT",
-  "homepage": "https://pymumu.github.io/smartdns/",
+  "homepage": "https://smartdns.github.io/smartdns/",
   "private": false,
   "scripts": {
     "dev": "next dev",
