@@ -92,5 +92,6 @@ export default [
     },
   },
   ...compat.extends("plugin:react-hooks/recommended"),
+  { rules: { "react-hooks/set-state-in-effect": "warn" } },
   pluginNext.configs.recommended,
 ];

@@ -5,6 +5,12 @@
   "licence": "MIT",
   "homepage": "https://smartdns.github.io/smartdns/",
   "private": false,
+  "browserslist": [
+    "chrome 90",
+    "edge 90",
+    "firefox 90",
+    "safari 15"
+  ],
   "scripts": {
     "dev": "next dev",
     "build": "next build",

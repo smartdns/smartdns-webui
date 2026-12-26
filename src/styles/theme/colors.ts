@@ -1,4 +1,4 @@
-import type { PaletteRange } from '@mui/material/styles/createPalette';
+type PaletteRange = Record<50 | 100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 950, string>;
 
 export const california = {
   50: '#fffaea',
