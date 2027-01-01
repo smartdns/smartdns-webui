@@ -32,7 +32,7 @@
     "@hookform/resolvers": "^5.2.2",
     "@melloware/react-logviewer": "^6.6.0",
     "@mui/icons-material": "7.3.6",
-    "@mui/lab": "7.0.1-beta.20",
+    "@mui/lab": "7.0.1-beta.25",
     "@mui/material": "^7.3.4",
     "@mui/system": "^7.3.3",
     "@mui/utils": "^7.3.6",
